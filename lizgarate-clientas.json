@@ -1,0 +1,21 @@
+{
+  "name": "Clientas y Alumnas · Liz Gárate",
+  "short_name": "Liz Gárate",
+  "description": "Clientas y alumnas de Liz Gárate",
+  "background_color": "#a67664",
+  "theme_color": "#a67664",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/LizGarate/main/open-graph_1200x1200.jpg",
+      "sizes": "1200x1200",
+      "type": "image/jpeg",
+      "purpose": "any"
+    },
+    {
+      "src": "https://raw.githubusercontent.com/MigueElPublicista/LizGarate/main/open-graph_1200x1200.jpg",
+      "sizes": "1200x1200",
+      "type": "image/jpeg",
+      "purpose": "maskable"
+    }
+  ]
+}
